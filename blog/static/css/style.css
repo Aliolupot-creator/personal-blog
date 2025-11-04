@@ -1,0 +1,108 @@
+/* C:\Users\MY LAPTOP\Desktop\personal_blog\static\css\style.css */
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #41415a;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #271050;
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: rgb(246, 133, 41);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #3c3b31; /* Gold on hover */
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+h1, h2, h3 {
+    color: #c45d79;
+    border-bottom: 2px solid #e1e1e1;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+/* Styles for blog.html */
+.blog-post {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.blog-image {
+    max-width: 100%;
+    height: auto;
+    max-height: 400px; /* Limits the height of the random image */
+    display: block;
+    margin: 15px auto;
+    border: 5px solid #e9b9b9;
+    border-radius: 8px;
+    object-fit: cover; /* Ensures image covers the area nicely */
+}
+
+/* Styles for show_all.html */
+.all-posts .post-item {
+    border-left: 5px solid #082f58;
+    padding-left: 15px;
+    margin-bottom: 25px;
+    background-color: #f6f6f4;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.all-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.all-image-thumbnail {
+    width: 150px; /* Small thumbnail size */
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #3c4042;
+    transition: transform 0.3s;
+}
+
+.all-image-thumbnail:hover {
+    transform: scale(1.05);
+}
+
+/* Styles for about.html */
+.about-section {
+    padding: 20px;
+    text-align: justify;
+}
+
+footer {
+    text-align: center;
+    padding: 1em 0;
+    background-color: #333;
+    color: rgb(243, 210, 210);
+    margin-top: 30px;
+    font-size: 0.9em;
+}

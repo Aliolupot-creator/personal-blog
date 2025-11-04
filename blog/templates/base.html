@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My Personal Blog{% endblock %}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="{% url 'blog_list' %}">Home</a> |
+            <a href="{% url 'show_all' %}">All Posts</a> |
+            <a href="{% url 'about' %}">About Me</a>
+        </nav>
+        <h1>{% block header %}Welcome to My Blog{% endblock %}</h1>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2023 My Personal Blog. All rights reserved.</p>
+    </footer>
+</body>
+</html>
